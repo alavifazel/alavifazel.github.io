@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Logarithm an exponential function"
+title:  "Logarithm and exponential function"
 permalink: logarithm-and-exponential-function
 description: The math behind logarithm and exponential function and how their applications in Electrical Engineering
 date:   2021-10-22 05:19:46 +0330
