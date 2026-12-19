@@ -21,7 +21,7 @@ Also, I co-host the <a href="https://youtube.com/@bitfmpodcast">@bitfmpodcast</a
 - <a href="https://github.com/LibreDSP/workspace">LibreDSP Workspace</a> : The web UI (written in Typescript) for the LibreDSP library.
 - <a href="https://github.com/alavifazel/fault-tolerant-iot-devs">fault-tolerant-iot-devs</a> : a <a href="https://en.wikipedia.org/wiki/DEVS">DEVS-based</a> platform to simulate a netwowrk of IoT nodes. 
 - <a href="https://github.com/alavifazel/Load-Balancer_PriorityQueuing">Load-Balancer_PriorityQueuing</a>: Modeling and simulating load balancer system with priority queueing scheduling.
-- <a href="https://github.com/alavifazel/block_puzzle">block_puzzle</a> : A simple 2D puzzle game similar to Blockout written in C++.
+- <a href="https://github.com/arena-lisp/arena-lisp">arena-lisp</a> : A tiny Lisp interpreter.
 
 
 - <a href="https://opac.nlai.ir/opac-prod/bibliographic/5290295">[Book] C++ Tutorial book (in Farsi)</a>
